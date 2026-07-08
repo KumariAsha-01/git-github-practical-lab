@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Conflicting text on main
+=======
+Modified text on branch
+>>>>>>> real-conflict-branch
